@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "helperdender",
+        "uuid": 13513959,
+        "checksum": "bdd8s8"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "production"
+    }
+}
